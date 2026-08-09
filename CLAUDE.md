@@ -58,3 +58,12 @@ Follow the formats in CONTRIBUTING.md:
 - Hooks: JSON with matcher and hooks array
 
 File naming: lowercase with hyphens (e.g., `python-reviewer.md`, `tdd-workflow.md`)
+
+## Active repositories
+
+Treat every repository attached to the session as in scope by default. Search,
+read, and change across all active repos as the work requires — without being
+told which one to use, and without asking which repo is meant when it is
+discoverable from the request or the code.
+
+Say which repo each change landed in.
